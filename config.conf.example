@@ -1,0 +1,12 @@
+[System]
+data_dir = ~/crypto-kline-aggregator-data
+log_level = INFO
+
+[Exchange]
+request_timeout_ms = 30000
+max_retries = 3
+retry_delay = 1.0
+concurrency = 10
+
+[Tokens]
+default_user = your-generated-api-key
